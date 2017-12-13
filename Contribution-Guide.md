@@ -1,5 +1,3 @@
-## Contributing
-
 You can contribute to **30 seconds of code** by editing this wiki page directly with snippets that you find useful, updating/fixing issues with current snippets and/or making additions.
 
 ### Guidelines for new snippets
