@@ -50,6 +50,16 @@ const average = arr =>
 // average([1,2,3]) -> 2
 ```
 
+#### Apps Script (variant of ES5)
+```js
+function average(arr) {
+    return arr.reduce(function(acc, val) {
+        acc + val,
+        0
+    }) / arr.length;
+}
+```
+
 ### Bottom visible
 
 Use `scrollY`, `scrollHeight` and `clientHeight` to determine if the bottom of the page is visible.
